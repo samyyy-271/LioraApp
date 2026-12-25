@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Liora</string>
+    <string name="title_activity_main">Liora</string>
+    <string name="package_name">com.shyam.liora</string>
+    <string name="custom_url_scheme">com.shyam.liora</string>
+</resources>
